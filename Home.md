@@ -1,7 +1,7 @@
-###Introduction </br>
+#Introduction </br>
 People's interest in sports is very high. To diet or to build a body like this, I mainly do gym or home training. In the case of fitness, it is difficult for beginners to enter, and above all, the cost of PT is not high. I decided to create a platform for people who wanted to get into health but were having trouble starting and struggling with the cost. The target audience of our application is divided into two categories: PT trainers and fitness beginners. It is a platform that matches these two, and beginners in health can get feedback on necessary information such as exercise and diet from the matched PT trainer, and the PT trainer provides feedback to users with less effort than members who do face-to-face.
 
-###Objective </br>
+#Objective </br>
 This is our service goal.
 First, after matching a fitness beginner with a PT trainer, When a fitness beginner takes a picture of the food eaten today or the result of InBody and registers it in the application, It recognizes this within the application, retrieves the information, and delivers it to the PT trainer.
 The PT trainer sees that information and provides feedback and the next workout plan or the next diet back to the user.
