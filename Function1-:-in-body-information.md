@@ -4,9 +4,6 @@ We will provide a form for members to fill out information. In the form, you wil
 ## Automatic input using OCR
 Members can fill out this information themselves, but through OCR technology, the user will take a picture of the InBody result sheet and it will be automatically filled in. Here, sufficient information is provided to the trainer only with the picture of the InBody result sheet, but the reason for storing data using OCR is to make predictions possible on their own without a trainer through modeling that predicts with the collected data.
 We plan to use the OCR API or Tesseract OCR provided by Kakao Vision to store the data in the InBody result sheet according to the form.
-Based on this registered form, we plan to store and manage member information in the database.
-Based on the member information stored in the database, trainers can check the member information in the form of a list view.
-In order to display user-defined data in the listview, use the adapter to bring the data to be displayed on the item to the database and define it, and then specify it in the ListView after creating the Adapter.
 
 ## Provides map function to locate in-body machines
 We plan to add a function to check where InBody can be used.
