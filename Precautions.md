@@ -1,1 +1,2 @@
-Precautions
+# Precautions
+For accurate recognition, there must be one kind of food in one picture. The shooting angle should be taken from a stereotactic 90 degree or a side 45 degree angle. (Food must be visible when shooting from the side) The camera is a smartphone with 5 megapixels or more.The shooting distance should be within 10~100cm.
