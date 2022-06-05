@@ -1,0 +1,1 @@
+Trainers can view user information
