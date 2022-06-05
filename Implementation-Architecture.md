@@ -1,0 +1,8 @@
+# Implementation Architecture  
+## First  
+![image](https://user-images.githubusercontent.com/27857543/172055447-130591c2-e55d-4377-b084-c050f7f049e4.png)
+The implementation of the application implemented using the server and the client is also one plan. Through the Kakao API, you can receive OCR results for the location of the health center where InBody can be measured and your InBody. Sends the API response result to the server and saves it as a personal result. The food information taken by the camera is transmitted to the server, analyzed by a trained machine learning model, and then sent back to the client. Implement one-on-one conversations with trainers through the server and database.
+
+## Second  
+![image](https://user-images.githubusercontent.com/27857543/172055536-b25f1d40-d401-4454-a179-94b39c05c87b.png)
+There are also two plans to implement an application created by reducing the use of the server and making the most of Android's features. Through the Kakao API, you can receive OCR results for the location of the health center where InBody can be measured and your InBody. Sends the API response result to Firebase and saves it as a personal result. The food information taken with the camera is analyzed by a trained machine learning model using tensorflow lite, and then delivered back to the client. Implement one-on-one conversations with trainers through Firebase. To use machine learning models on Android, we use tensorFlow Lite.
