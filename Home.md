@@ -1,1 +1,11 @@
-Welcome to the Fooching wiki!
+#Introduction
+People's interest in sports is very high. To diet or to build a body like this, I mainly do gym or home training. In the case of fitness, it is difficult for beginners to enter, and above all, the cost of PT is not high. I decided to create a platform for people who wanted to get into health but were having trouble starting and struggling with the cost. The target audience of our application is divided into two categories: PT trainers and fitness beginners. It is a platform that matches these two, and beginners in health can get feedback on necessary information such as exercise and diet from the matched PT trainer, and the PT trainer provides feedback to users with less effort than members who do face-to-face.
+
+#Objective
+This is our service goal.
+First, after matching a fitness beginner with a PT trainer, When a fitness beginner takes a picture of the food eaten today or the result of InBody and registers it in the application, It recognizes this within the application, retrieves the information, and delivers it to the PT trainer.
+The PT trainer sees that information and provides feedback and the next workout plan or the next diet back to the user.
+As mentioned earlier, the InBody information and diet information are recognized by the user simply by taking a photo.
+Recognized information is converted into text information according to the form. In the case of a diet, it recognizes what the menu of food is, calculates calories and sends it to the trainer. This information will be stored in the server and will be used as a dataset later.
+In particular, since InBody information is essential information that cannot be missed in health, for users who do not have an InBody measuring device at home, we plan to inform you of a measurement location near your home within the application. There are applications on the market that match users and PT trainers, but in the case of hidden masters, they do not support any functions for fitness after that.
+In addition, other fitness applications can mainly record their own workouts and see changes, but cannot receive feedback from professional fitness trainers. As a health-focused platform, our application will be released by supplementing those shortcomings.
