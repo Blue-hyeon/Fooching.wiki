@@ -3,6 +3,8 @@
 We will provide a form for members to fill out information. In the form, you will fill out InBody's information and other discomforts in your body (such as herniated disc, disease). Based on this information, you will proceed with counseling and management with the trainer. These information items need to be updated in a period of about one month.
 
 ## Automatic input using OCR
+![image](https://user-images.githubusercontent.com/27857543/172056807-6e2230e9-76c6-4749-8e75-9d4fceab668f.png)  
+![image](https://user-images.githubusercontent.com/27857543/172056831-8656e0e9-5e1a-4fef-a91e-ae7c36f5a5ff.png)  
 Members can fill out this information themselves, but through OCR technology, the user will take a picture of the InBody result sheet and it will be automatically filled in. Here, sufficient information is provided to the trainer only with the picture of the InBody result sheet, but the reason for storing data using OCR is to make predictions possible on their own without a trainer through modeling that predicts with the collected data.
 We plan to use the OCR API or Tesseract OCR provided by Kakao Vision to store the data in the InBody result sheet according to the form.
 
