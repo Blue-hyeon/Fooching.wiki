@@ -1,5 +1,5 @@
 ## One-on-one with trainers
-![image](https://user-images.githubusercontent.com/27857543/172056998-c05fe31a-5f04-45ca-b900-d613cf20b0fc.png)  
+![image](https://user-images.githubusercontent.com/27857543/172057018-2b18d173-c79b-4f46-aa26-3bf0fbcd6c7b.png)  
 For such one-to-one matching, we are thinking of a way to match applications like '숨은고수' or '김과외'.
 In the case of '숨은고수', you can find a master in the field you need and put in your inquiry, and in the case of '김과외', tutors and students can find matching partners in both directions. As such, we plan to make it interactive for trainers and users. If you use the bulletin board window to register a job posting so that you can find the other person you need, you can see the job posting and contact each other to coordinate their opinions and then match them. It's possible.
 
