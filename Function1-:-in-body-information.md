@@ -1,5 +1,5 @@
 ## Direct user input
-![image](https://user-images.githubusercontent.com/27857543/172056773-ea9e16c4-5345-49cd-b9e3-89dc645b5a32.png)
+![image](https://user-images.githubusercontent.com/27857543/172056773-ea9e16c4-5345-49cd-b9e3-89dc645b5a32.png)  
 We will provide a form for members to fill out information. In the form, you will fill out InBody's information and other discomforts in your body (such as herniated disc, disease). Based on this information, you will proceed with counseling and management with the trainer. These information items need to be updated in a period of about one month.
 
 ## Automatic input using OCR
