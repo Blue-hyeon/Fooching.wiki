@@ -9,6 +9,7 @@ Members can fill out this information themselves, but through OCR technology, th
 We plan to use the OCR API or Tesseract OCR provided by Kakao Vision to store the data in the InBody result sheet according to the form.
 
 ## Provides map function to locate in-body machines
+![image](https://user-images.githubusercontent.com/27857543/172056945-9a65748c-7125-48db-acca-e5fd0a2fc44c.png)  
 We plan to add a function to check where InBody can be used.
 As a result of our research, there are many places where you can use InBody for free, such as public health centers, community centers, national health insurance public health promotion centers, and some gyms.
 We plan to provide a map so that members can find a place when they need an InBody measurement so they can search through it.
