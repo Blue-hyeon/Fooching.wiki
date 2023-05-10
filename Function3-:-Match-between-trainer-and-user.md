@@ -5,7 +5,19 @@ In the case of '숨은고수', you can find a master in the field you need and p
 
 ## Send user diet information
 ![image](https://user-images.githubusercontent.com/27857543/172056973-a5b0abd5-eb1a-45c4-8735-f652213b13cf.png)  
-For calorie analysis, first record food and record your diet. Analyze the images taken for food classification and quantity estimation. In this case, we plan to use an image dataset to perform object detection to identify food in a photo using yolo, and to classify food using CNN or Densenet to identify what kind of food the object is. After that, the analyzed result value is submitted to the database server to derive calorie and nutritional content information for food intake. The additionally analyzed result values ​​are submitted to the database server to derive calorie and nutritional content information for food intake. Each customized information is submitted from the database server to the Android app server to finally provide services to the user and deliver the user's information to the trainer.
+For calorie analysis, first take a picture of the food and record the calories. Analyze captured images for food classification and quantity calculation. In this case, we used a CNN model to classify food using an image dataset to identify what food an object is. In addition, to estimate the amount of food, the depth map and point cloud are created using the Depth Estimation Network and the volume is calculated. Calculate the number of calories per gram entered and the calculated volume, and save the analyzed results to the database server. It is transmitted from the database server to the Android app server to finally provide services to the user and store the user's information in the database.
+
+
+InceptionV3 model use
+![image](https://github.com/Blue-hyeon/Fooching/assets/27857543/f28ae415-f4df-4d31-b5d4-b335679067da)
+I set batch_size to 64 and epochs to 14, and the accuracy was 80%.
+
+![image](https://github.com/Blue-hyeon/Fooching/assets/27857543/bda18213-2119-49f4-b796-418be8df6988)
+Volume Estimation work flow
+Create depth map and point cloud using Depth Estimation Network.
+Volume calculation using segmentation network and generated point cloud
+
+
 
 ## Feedback from the trainer
 ![image](https://user-images.githubusercontent.com/27857543/172057132-c833d8ed-a733-4ccf-b1c3-75f6e5987115.png)  
