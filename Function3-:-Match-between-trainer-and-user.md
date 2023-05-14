@@ -8,10 +8,9 @@ In the case of '숨은고수', you can find a master in the field you need and p
 For calorie analysis, first take a picture of the food and record the calories. Analyze captured images for food classification and quantity calculation. In this case, we used a CNN model to classify food using an image dataset to identify what food an object is. In addition, to estimate the amount of food, the depth map and point cloud are created using the Depth Estimation Network and the volume is calculated. Calculate the number of calories per gram entered and the calculated volume, and save the analyzed results to the database server. It is transmitted from the database server to the Android app server to finally provide services to the user and store the user's information in the database.
 
 ![image](https://github.com/Blue-hyeon/Fooching/assets/27857543/9e8dd24e-7e12-4f91-a085-c169b8fcffcd)
-
 InceptionV3 model use
-![image](https://github.com/Blue-hyeon/Fooching/assets/27857543/f28ae415-f4df-4d31-b5d4-b335679067da)
 
+![image](https://github.com/Blue-hyeon/Fooching/assets/27857543/f28ae415-f4df-4d31-b5d4-b335679067da)
 I set batch_size to 64 and epochs to 14, and the accuracy was 80%.
 
 ![image](https://github.com/Blue-hyeon/Fooching/assets/27857543/bda18213-2119-49f4-b796-418be8df6988)
