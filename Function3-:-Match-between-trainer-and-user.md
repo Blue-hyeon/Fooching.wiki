@@ -11,7 +11,7 @@ For calorie analysis, first take a picture of the food and record the calories. 
 Learning Model : InceptionV3 model use
 
 ![image](https://github.com/Blue-hyeon/Fooching/assets/27857543/f28ae415-f4df-4d31-b5d4-b335679067da)
-Result : set batch_size to 64 and epochs to 14, and the accuracy was 80%.
+Result : set batch_size to 64 and epochs to 14, and the accuracy was 80%. There are a total of 18 types of food that can be distinguished, and the type is 'Galbitang', 'Gamjatang', 'Gomtang_Seolleongtang', 'Gwamegi', 'Kimchi Stew', 'Chicken Gyejang', 'Dongtae Stew', 'Doenjang Jjigae', 'Maeuntang', 'Samgyetang', 'Soft Tofu Stew', 'Seasoned Chicken', 'Salted Fish', 'Chueotang', 'Kongjaban', 'Pyeonyuk', 'pizza', 'fried chicken'.
 
 ![image](https://github.com/Blue-hyeon/Fooching/assets/27857543/bda18213-2119-49f4-b796-418be8df6988)
 Volume Estimation work flow
