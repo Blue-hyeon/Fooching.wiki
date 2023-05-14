@@ -3,11 +3,11 @@
 For such one-to-one matching, we are thinking of a way to match applications like '숨은고수' or '김과외'.
 In the case of '숨은고수', you can find a master in the field you need and put in your inquiry, and in the case of '김과외', tutors and students can find matching partners in both directions. As such, we plan to make it interactive for trainers and users. If you use the bulletin board window to register a job posting so that you can find the other person you need, you can see the job posting and contact each other to coordinate their opinions and then match them. It's possible.
 
-## Send user diet information
+## Measure the calories in your food.
 ![image](https://user-images.githubusercontent.com/27857543/172056973-a5b0abd5-eb1a-45c4-8735-f652213b13cf.png)  
 For calorie analysis, first take a picture of the food and record the calories. Analyze captured images for food classification and quantity calculation. In this case, we used a CNN model to classify food using an image dataset to identify what food an object is. In addition, to estimate the amount of food, the depth map and point cloud are created using the Depth Estimation Network and the volume is calculated. Calculate the number of calories per gram entered and the calculated volume, and save the analyzed results to the database server. It is transmitted from the database server to the Android app server to finally provide services to the user and store the user's information in the database.
 
-
+![image](https://github.com/Blue-hyeon/Fooching/assets/27857543/9e8dd24e-7e12-4f91-a085-c169b8fcffcd)
 InceptionV3 model use
 ![image](https://github.com/Blue-hyeon/Fooching/assets/27857543/f28ae415-f4df-4d31-b5d4-b335679067da)
 I set batch_size to 64 and epochs to 14, and the accuracy was 80%.
