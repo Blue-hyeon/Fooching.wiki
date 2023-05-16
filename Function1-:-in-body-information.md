@@ -1,6 +1,6 @@
 ## Direct user input
 ![image](https://user-images.githubusercontent.com/27857543/172056773-ea9e16c4-5345-49cd-b9e3-89dc645b5a32.png)  
-We will provide a form for members to fill out information. In the form, you will fill out InBody's information and other discomforts in your body (such as herniated disc, disease). Based on this information, you will proceed with counseling and management with the trainer. These information items need to be updated in a period of about one month.
+We provide a form for members to fill out information. In the form, you can provide details about InBody information and any other physical discomforts such as herniated discs or diseases. Based on this information, we conduct counseling and management with the trainer. These information items need to be updated approximately every month.
 
 ## Automatic input using OCR
 ![image](https://user-images.githubusercontent.com/27857543/172056807-6e2230e9-76c6-4749-8e75-9d4fceab668f.png)  
