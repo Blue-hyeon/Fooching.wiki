@@ -23,5 +23,6 @@ Volume calculation using segmentation network and generated point cloud
 
 
 ## Feedback from the trainer
-![image](https://user-images.githubusercontent.com/27857543/172057132-c833d8ed-a733-4ccf-b1c3-75f6e5987115.png)  
+![image](https://user-images.githubusercontent.com/27857543/172057132-c833d8ed-a733-4ccf-b1c3-75f6e5987115.png) 
+If the 1-on-1 match with the trainer above is successful, chatting with the trainer is automatically possible. 
 By using node.js and socket.io or Firebase, the user's information, diet, and exercise performance are transmitted to the trainer, and the trainer's feedback and coaching are sent to the user so that they can chat with the related contents.
