@@ -27,3 +27,7 @@ Volume calculation using segmentation network and generated point cloud
 If the 1-on-1 match with the trainer above is successful, chatting with the trainer is automatically possible.
  
 By using node.js and socket.io or Firebase, the user's information, diet, and exercise performance are transmitted to the trainer, and the trainer's feedback and coaching are sent to the user so that they can chat with the related contents.
+![캡처](https://github.com/Blue-hyeon/Fooching/assets/64238390/2f4a5e29-f64a-4285-9958-a91f20f84a2d)
+
+
+In the chat room, you can send text and images. The images are stored in Firebase in the form of binary numbers when saved and converted back to images when transmitted.
