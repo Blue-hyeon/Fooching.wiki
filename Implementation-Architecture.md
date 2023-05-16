@@ -1,10 +1,4 @@
 # Implementation Architecture  
 ## First  
 ![image](https://github.com/Blue-hyeon/Fooching/assets/27857543/370ca756-e856-48e1-bf67-1d636b07682f)
-The implementation of the application implemented using the server and the client is also one plan. Through the Kakao API, you can receive OCR results for the location of the health center where InBody can be measured and your InBody. Sends the API response result to the server and saves it as a personal result. The food information taken by the camera is transmitted to the server, analyzed by a trained machine learning model, and then sent back to the client. Implement one-on-one conversations with trainers through the server and database.
-
 This is an implementation diagram of an application implemented using a server and a client. Through the Kakao API, you can check the location of the public health center where InBody can be measured. Food information captured by the camera and in-body photos to be used for OCR are sent to the backend and analyzed by a trained machine learning model. The analyzed result is saved in Firebase and sent back to the client. In addition, one-on-one conversations between trainers and members were implemented through the database.
-
-## Second  
-![image](https://user-images.githubusercontent.com/27857543/172055536-b25f1d40-d401-4454-a179-94b39c05c87b.png)  
-There are also two plans to implement an application created by reducing the use of the server and making the most of Android's features. Through the Kakao API, you can receive OCR results for the location of the health center where InBody can be measured and your InBody. Sends the API response result to Firebase and saves it as a personal result. The food information taken with the camera is analyzed by a trained machine learning model using tensorflow lite, and then delivered back to the client. Implement one-on-one conversations with trainers through Firebase. To use machine learning models on Android, we use tensorFlow Lite.
