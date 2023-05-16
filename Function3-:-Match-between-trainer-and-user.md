@@ -30,4 +30,4 @@ By using node.js and socket.io or Firebase, the user's information, diet, and ex
 ![캡처](https://github.com/Blue-hyeon/Fooching/assets/64238390/2f4a5e29-f64a-4285-9958-a91f20f84a2d)
 
 
-In the chat room, you can send text and images. The images are stored in Firebase in the form of binary numbers when saved and converted back to images when transmitted.
+In the chat room, you can send text and images. The images are stored in Firebase in the form of binary numbers when saved and converted back to images when transmitted. In addition, the photo upload function is added in this chat room to enable smooth communication between members and trainers. This photo allows the trainer to see the updated in-body photos of the members.
