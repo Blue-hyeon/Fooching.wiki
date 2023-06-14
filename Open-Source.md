@@ -3,7 +3,6 @@ Estimating the volume of food items. Depth Estimation is a method for estimating
 https://github.com/AlexGraikos/food_volume_estimation
 
 # Food Classification
-
 Using VGGNet, we experimented by changing the number of layers, types, and overfitting methods, and created a CNN model with improved performance. It consisted of 7 convolution layers and 5 pooling layers. As a model developed by Oxford University's research team VGG, it is a model that won the runner-up in the 2014 ImageNet image recognition competition. VGG16 consists of 16 layers, 13 convolution layers and 3 fully connected layers. Simplicity and Uniformity VGGNet has a straightforward and uniform architecture. It uses small 3x3 convolutional filters stacked together, which makes the network easier to understand and implement. Accuracy is the primary concern and computational resources are not a limiting factor.
 
 # Food image
